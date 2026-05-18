@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECUST Course Paper Skills"
+  short_description: "ECUST course paper workflow for smart manufacturing"
+  default_prompt: "Use $ecust-course-paper-skills to draft or revise a 华东理工大学 course paper from a template and brief."
